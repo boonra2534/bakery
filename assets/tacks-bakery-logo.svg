@@ -1,0 +1,28 @@
+<svg width="500" height="500" xmlns="http://www.w3.org/2000/svg" style="background-color:#F0F8FF;">
+    <!-- Cartoon Cupcake -->
+    <g transform="translate(150, 150)">
+        <!-- Cupcake Base -->
+        <path d="M 50,150 Q 100,250 150,150 Z" fill="#B0C4DE"/>
+        <rect x="50" y="150" width="100" height="80" fill="#4682B4"/>
+        
+        <!-- Frosting -->
+        <circle cx="100" cy="120" r="60" fill="#FFFFFF"/>
+        <circle cx="70" cy="130" r="50" fill="#FFFFFF"/>
+        <circle cx="130" cy="130" r="50" fill="#FFFFFF"/>
+        
+        <!-- Cherry on top -->
+        <circle cx="100" cy="80" r="15" fill="#FF6347"/>
+        <path d="M 100 80 Q 120 60 130 40" stroke="#8B0000" stroke-width="4" fill="none"/>
+
+        <!-- Face -->
+        <circle cx="85" cy="120" r="5" fill="#2F4F4F"/>
+        <circle cx="115" cy="120" r="5" fill="#2F4F4F"/>
+        <path d="M 90 140 Q 100 150 110 140" stroke="#2F4F4F" stroke-width="3" fill="none"/>
+    </g>
+
+    <!-- Bakery Name -->
+    <text x="250" y="380" font-family="Playfair Display, serif" font-size="40" fill="#4682B4" text-anchor="middle">Tack's Bakery</text>
+
+    <!-- Slogan -->
+    <text x="250" y="430" font-family="Lora, serif" font-size="20" fill="#2F4F4F" text-anchor="middle">Baked with love, served with a smile.</text>
+</svg>
